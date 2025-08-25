@@ -1,4 +1,4 @@
-# Environment Provider
+# EnvProvider
 
 ## I- When to use it
 

@@ -81,15 +81,15 @@ Providers are the heart of your ConFigue. The goal of a provider is to return th
 The StaticConFigueProvider is a Provider that load all the key/value pairs at startup and can't change during the execution of the program.<br>
 The DynamicConFigueProvider on the other side get the value associated to a key during execution so it can handle configuration modifications without restarting the program.
 
-### 1 - [DefaultProvider](default_provider)
+### 1 - [DefaultProvider](DefaultProvider)
 
-### 2 - [EnvProvider](env_provider)
+### 2 - [EnvProvider](EnvProvider)
 
 ### 3- File Providers
 
-- [StaticFileProvider](static_file_provider)
+- [StaticFileProvider](StaticFileProvider)
 
-- [DynamicFileProvider](dynamic_file_provider)
+- [DynamicFileProvider](DynamicFileProvider)
 
 ### 4- Database Providers
 

@@ -1,4 +1,4 @@
-# Default Provider
+# DefaultProvider
 
 ## I- When to use it
 

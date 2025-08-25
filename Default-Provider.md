@@ -1,5 +1,3 @@
-
-# [Back to Menu](PyConFigue)
 # Default Provider
 
 ## I- When to use it

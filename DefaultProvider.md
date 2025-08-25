@@ -26,7 +26,7 @@ This provider support multiple default configurations as a dict as long as a con
 
 The example below show how to do it:
 
-```
+```python
 class DevConFigue(MyConFigueModel):
     CONFIG_KEY = "value"
     CONFIG_KEY_2= 2
